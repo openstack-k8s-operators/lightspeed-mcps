@@ -14,7 +14,9 @@ RUN pkgs=$(cat /tmp/builddeps.txt | grep -v '^#' | grep -v '^$' | tr '\n' ' ') &
     if [ -n "${pkgs}" ]; then microdnf -y install ${pkgs}; microdnf clean all; fi
 
 COPY ${S2I_FOLDER}/requirements.lock /tmp/requirements.lock
-RUN pip3 wheel -r /tmp/requirements.lock --wheel-dir ./wheels && \
+# --no-binary cryptography: build it against the system OpenSSL so crypto stays
+# inside the RHEL FIPS boundary (PyPI wheels vendor their own OpenSSL)
+RUN pip3 wheel --no-binary cryptography -r /tmp/requirements.lock --wheel-dir ./wheels && \
     pip3 wheel --no-deps . --wheel-dir ./wheels
 
 COPY openshift-client-linux-${TARGETARCH}.tar.gz oc.tar.gz
