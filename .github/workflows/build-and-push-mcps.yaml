@@ -144,7 +144,7 @@ jobs:
         # event name flows through), so gate on the repository: the test suite
         # only exists here. Update the name if this repo is renamed or moved.
         if: ${{ github.repository == 'openstack-k8s-operators/lightspeed-mcps' }}
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
       - name: Integration tests (fake cluster)
         if: ${{ github.repository == 'openstack-k8s-operators/lightspeed-mcps' }}
