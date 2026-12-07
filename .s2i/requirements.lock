@@ -421,13 +421,13 @@ h11==0.16.0 \
     #   -c /tmp/upper-constraints.txt
     #   httpcore2
     #   uvicorn
-httpcore2==2.16.2 \
-    --hash=sha256:16051ae2a42f776007543f32de9349a317b23d2cbb4e1456b4bac0e88b87419a \
-    --hash=sha256:6c519d0f7b44f7269fa9bbb4d2763db395a4a2370f046d8e8e0a4b38227815d2
+httpcore2==2.18.0 \
+    --hash=sha256:6e41b9eb2ab5ec4a295cdb5aafe829bc927870fea18c08b68a59e38401727486 \
+    --hash=sha256:b1214ec379c7f96d8c7c587fb4d7fe13489c399899705c2f2d99a1a1051d3e18
     # via httpx2
-httpx2==2.16.2 \
-    --hash=sha256:748b615678f07d8e3b183efe81ad13b655ca88bfc56ce4589219b2d442860574 \
-    --hash=sha256:f05c13aade4c45dbf1c9060647a1058f0acad62398fad96e741269edb33d46f5
+httpx2==2.18.0 \
+    --hash=sha256:38208e71fc37da11d103abdcfa47811d3c18eb0f4d1bcab87c7734fc8857e9bf \
+    --hash=sha256:a979cb9e0b67d5de238b5abb039f5342c2501fd2d09772843947ebe7bc699601
     # via mcp
 idna==3.18 \
     --hash=sha256:7f952cbe720b688055e3f87de14f5c3e5fdaa8bc3928985c4077ca689de849a2 \
@@ -999,9 +999,9 @@ pydantic-core==2.46.4 \
     # via
     #   -c /tmp/upper-constraints.txt
     #   pydantic
-pydantic-settings==2.16.3 \
-    --hash=sha256:10e36f616623ebb586c05ca3d3cd22927146869db413d4f14c20c514442a1337 \
-    --hash=sha256:d1db16a2d34006323a1b42c0640898da58adfbad7ec30baaa9e2b18aafc08999
+pydantic-settings==2.16.4 \
+    --hash=sha256:4847e7bee4579e8cc3c74beb22e462807270811e6aaadb4d07271a481e9daa75 \
+    --hash=sha256:673acf91cd87e608bdebb9fe45796ba643714357299f9484642d5601b145b508
     # via rhos-ls-mcps (pyproject.toml)
 pygments==2.20.0 \
     --hash=sha256:6757cd03768053ff99f3039c1a36d6c0aa0b263438fcab17520b30a303a82b5f \
