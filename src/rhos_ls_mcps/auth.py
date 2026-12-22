@@ -1,3 +1,4 @@
+import hmac
 from dataclasses import dataclass
 
 from mcp.server.auth.provider import (
@@ -20,7 +21,7 @@ class StaticTokenVerifier(TokenVerifier):
         self.scopes = ["read"] if read_only else ["read", "write"]
 
     async def verify_token(self, token: str) -> AccessToken | None:
-        if self.token != token:
+        if not hmac.compare_digest(self.token, token):
             return None
         return AccessToken(
             token=token,

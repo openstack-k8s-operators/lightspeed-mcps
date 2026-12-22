@@ -4,3 +4,7 @@ gcc
 python3-devel
 python3-pip
 python3-wheel
+cargo
+rustc
+openssl-devel
+pkgconf-pkg-config
