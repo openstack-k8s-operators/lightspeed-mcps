@@ -421,13 +421,13 @@ h11==0.16.0 \
     #   -c /tmp/upper-constraints.txt
     #   httpcore2
     #   uvicorn
-httpcore2==2.18.1 \
-    --hash=sha256:102fedc5041ea203b7776445c5a3a41566d8225b030a4bb33cd9c7486645cd5e \
-    --hash=sha256:7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252
+httpcore2==2.18.2 \
+    --hash=sha256:a794e9d7aecebfa87b67cb0d1b4db07eb307ffb7775c6c95c7f9de2e7b1c791d \
+    --hash=sha256:cd1679a427a9ae15145b8c5489d38f1a2e3eaf800c6172ad5047c4eb0fececf9
     # via httpx2
-httpx2==2.18.1 \
-    --hash=sha256:72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372 \
-    --hash=sha256:f88c9d269efd0b6ee4a8e646a58d2729e91deca8573c99b735de5c9623cb58d6
+httpx2==2.18.2 \
+    --hash=sha256:2efbda213d2f2d3dc92516b7269b18f038fde2abdaaec9a57f14fa169fee22db \
+    --hash=sha256:fd5a5442460e9ee9ca8c20cb8a804353a6405b53ede0deb63eecc530e357acc9
     # via mcp
 idna==3.18 \
     --hash=sha256:7f952cbe720b688055e3f87de14f5c3e5fdaa8bc3928985c4077ca689de849a2 \
@@ -522,13 +522,13 @@ markdown-it-py==4.2.0 \
     # via
     #   -c /tmp/upper-constraints.txt
     #   rich
-mcp==2.4.0 \
-    --hash=sha256:17eaeb940d1f8e379b9fd18af621f33cfcafc6928a17b28bfe51285c58565875 \
-    --hash=sha256:d34b032a711ba9228d8e313bdb5d3c47faaeee5e8af0a837e232e6aeb8e126bf
+mcp==2.4.1 \
+    --hash=sha256:172d0b4eca9ec477363d66482792d4f94fffed40d63983403bf4ed9d179f0681 \
+    --hash=sha256:9617ceb4193b1f6600c38749a71a5ec707fbc1201f8ae5bff2d951252eb5030d
     # via rhos-ls-mcps (pyproject.toml)
-mcp-types==2.4.0 \
-    --hash=sha256:d1506a9032d6f94fb3b7adaf00cd63315e7c73e7c19a43bbb1f22634daf48c7d \
-    --hash=sha256:e4894e2cdea74d676929e7a79d18f48651d4d550be9ef2a4f56287493f8aad53
+mcp-types==2.4.1 \
+    --hash=sha256:330e190ecf6bf41386cf101fd275545f68479887c2c44d622658d749b367295a \
+    --hash=sha256:7de6ba58ee5448a5609e7b78781c84bea90d6dbf624eaee0f62ff1adc8be8f3a
     # via mcp
 mdurl==0.1.2 \
     --hash=sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8 \
@@ -1064,9 +1064,9 @@ python-designateclient==7.0.0 \
     # via
     #   -c /tmp/upper-constraints.txt
     #   rhos-ls-mcps (pyproject.toml:osc-plugins)
-python-dotenv==1.2.4 \
-    --hash=sha256:42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc \
-    --hash=sha256:f0d53e69935a851c0dcc78f3ab7aaccd8cabef0b92382b576b824212902873c0
+python-dotenv==1.2.5 \
+    --hash=sha256:073c49d7fb901a4825ab4a42bb8c4b18e1a13b7b920344888a6f40dc1f9ae300 \
+    --hash=sha256:1167a9181eac99aaee333b23145ef2c9c4f616bb079738aa7f4ccd2bbcaac245
     # via pydantic-settings
 python-glanceclient==4.13.0 \
     --hash=sha256:eadbf8444dba65d396c07dd701d773f1bcc3eb9a233379e22409261227c5b88d \
@@ -1418,9 +1418,9 @@ six==1.17.0 \
     #   -c /tmp/upper-constraints.txt
     #   jsonpath-rw
     #   python-dateutil
-sse-starlette==4.0.1 \
-    --hash=sha256:6541e721b83e15231fff916d9880249e60a857076ef4366e0006b379584074c5 \
-    --hash=sha256:9c17694696fc98f91a5bf2b358c9e2d6c9269e44ad452f4f8feb5c124dcc9e38
+sse-starlette==5.0.0 \
+    --hash=sha256:b661fdea3bca44a2f5e3c0bfdcdab74437ae2562351e65dd14322acbe27608fd \
+    --hash=sha256:de880ef8eb8e4385ef5eac4f45a6a017096635e50a18853d4b14cbf8de205695
     # via mcp
 starlette==1.11.2 \
     --hash=sha256:1b1fea89bb142be4c71d5f5570ad4f113a418c5909c5bb351a69a041a4cd89dc \
